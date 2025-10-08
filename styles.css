@@ -1,0 +1,13 @@
+body {
+    background-color: #lightgrey;
+    font-family: Arial, sans-serif;
+}
+
+h2 {
+    color: rgb(138, 12, 81);
+}
+
+p {
+    font-size: 18px;
+    color: #161616;
+}
